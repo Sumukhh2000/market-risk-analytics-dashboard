@@ -20,6 +20,31 @@ The project combines traditional and model-based volatility estimation, Value at
 ---
 
 ## Risk Analytics Framework
+## Visual Risk Analysis
+
+### Value at Risk Comparison
+
+Comparison of Historical, Parametric and Monte Carlo VaR estimates.
+
+![VaR Comparison](var_comparison.png)
+
+### Volatility Model Comparison
+
+Comparison of Historical, EWMA and GARCH volatility estimates.
+
+![Volatility Comparison](volatility_comparison.png)
+
+### Risk Contribution
+
+Risk contribution across individual portfolio holdings.
+
+![Risk Contribution](risk_contribution.png)
+
+### Stress Testing
+
+Portfolio losses under adverse market scenarios.
+
+![Stress Testing](stress_testing.png)
 
 ### 1. Volatility Modelling
 
